@@ -1,1 +1,1 @@
-print("Task 1 stage 2,hello")
+print("Hello from the second Lab 4 clone!")
