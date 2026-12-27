@@ -1,1 +1,1 @@
-Lab status: ready
+Lab status: tests passed
