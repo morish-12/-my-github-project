@@ -1,1 +1,1 @@
-Lab status: tests passed
+Lab status: code reviewed; tests passed
